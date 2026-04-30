@@ -54,7 +54,7 @@ export default function Contact() {
           onClick={handleEmailClick}
           className="font-playfair italic text-xl md:text-2xl text-ink no-underline block py-6 border-t-2 border-ink border-b border-faint mb-8 hover:text-green transition-colors"
         >
-          mark.prins<span className="hidden">ignore-this</span>@ziggo.nl
+          contact<span className="hidden">ignore-this</span>@mark-prins.nl
         </a>
         <div className="flex flex-col">
           {socials.map((s) => (
