@@ -17,7 +17,7 @@
       "flag": "artisan",
       "arg": "serve",
       "comment": "# PHP / Laravel basics",
-      "output": "→ server gestart op :8000"
+      "output": "→ server is gestart op :8000"
     },
     {
       "id": 2,
